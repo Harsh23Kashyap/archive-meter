@@ -1,0 +1,3 @@
+Original study code, authored configuration grid and website are MIT licensed. Research source: Xu et al., *BOAD: Discovering Hierarchical Software Engineering Agents via Bandit Optimization*, arXiv2512.23631v2 (2026), https://arxiv.org/abs/2512.23631.
+
+`code/vendor_choose_subagent_tools.py` is a reviewed excerpt from iamxjy/BOAD-SWE-Agent commit a32a4f8e0d2130dddb9c7fe7fb068e3d8d50e6fc. It retains the original SWE-agent and BOAD modification notices in `code/UPSTREAM_LICENSE`. The surrounding study uses local stubs and does not run the full engine, models or benchmark. No paper assets, checkpoints or benchmark trajectories are redistributed. Source materials retain their rights.
