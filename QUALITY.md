@@ -1,0 +1,11 @@
+# Interface evidence and remaining checks
+
+Actual local browser checks cover the default context 115; all candidate θ choices through the selector; no-feasible-candidate context 109; custom cap 9/risk 0.07; invalid risk 2 and recovery; invalid context 217 and valid boundary 216; single-slot equality; rapid slot/initial-size changes; filters for 65 unsafe mean choices and 90 null risk choices; empty search, pagination, clearing and context navigation. Named views were inspected on desktop and 390-pixel phone layouts. All three phone body widths equal 390. A focused ArrowRight key scrolled the chart region by an observed half pixel; that is a targeted check, not full keyboard traversal.
+
+Both HTTP 503 and malformed index data recover through Retry. Failed case-file requests and a checksum-mismatched case recover through Retry case files. No console error was observed after the index recovery. Hashes are verified before case JSON is used. The index and four selected case files load on demand rather than loading the full scientific result bundle initially.
+
+Five actual downloads match saved evidence: default context 115, null context 109, a custom budget certificate, four candidate-check rows and 65 filtered context rows. Scientific arithmetic is independently validated; the actual browser helper matches 2,592 law/cap/risk settings and 216 paired choices.
+
+Scoped axe scans have zero violations in all three views. The planner has 13 incomplete SVG contrast checks; census and method have no incompletes. The scanner excludes unrelated Merlin extension content and injected QA controls/output. Explicit text-palette checks are recorded separately. Screenshots were reviewed; small nonzero probabilities were changed from rounded zero to “<0.01%”, and the phone legend now keeps each color key with its label. Changed states were rechecked.
+
+Actual 200% browser zoom, OS reduced-motion activation, spoken screen-reader testing, full keyboard traversal and independent usability review remain unverified. Reduced-motion CSS exists but is not an OS-setting test. Numerical and scanner checks are scoped evidence, not a universal accessibility or scientific-validity certification. No performance score is claimed unless a successful report exists. Exact hosted artifact verification and fresh hosted interaction/export are separate publication gates.
