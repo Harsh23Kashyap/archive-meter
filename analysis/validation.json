@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "coverage": {
+    "laws": 216,
+    "probability_masses": 6936,
+    "exact_backward_tails": 864,
+    "exact_backward_moments": 432,
+    "decision_contexts": 216,
+    "numerical_pointwise_precision_digits": 80,
+    "numerical_pointwise_absolute_tolerance": "1e-70"
+  },
+  "corruptions": {
+    "probability-mass": {
+      "rejected": true,
+      "reason": "probability mass"
+    },
+    "tail": {
+      "rejected": true,
+      "reason": "backward tail"
+    },
+    "chosen-theta": {
+      "rejected": true,
+      "reason": "chosen theta"
+    },
+    "missing-configuration": {
+      "rejected": true,
+      "reason": ""
+    }
+  },
+  "seconds": 9.22888354099996,
+  "raw_sha256": "a21f77a774b92ea4f5abc9cc3ed2da1dc0aae23ae72abb645556eabc2f98678e"
+}

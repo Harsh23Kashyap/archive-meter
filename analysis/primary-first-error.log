@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "code/run.py", line 49, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "code/run.py", line 27, in main
+    laws={rule:distribution(F(theta),n0,T,k,rule) for rule in inp['rules']}
+               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "code/run.py", line 19, in distribution
+    D=lcm(*(p.denominator for p in state));return {'denominator':str(D),'numerators':[str(p.numerator*(D//p.denominator)) for p in state],'mean':enc(history[-1]),'second_moment':enc(sum(b*b*p for b,p in enumerate(state))),'mean_path':[float(v) for v in history]}
+                                                                 ~~~^^^
+ValueError: Exceeds the limit (4300 digits) for integer string conversion; use sys.set_int_max_str_digits() to increase the limit
