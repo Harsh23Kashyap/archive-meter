@@ -1,0 +1,54 @@
+{
+  "schema": "archive-meter-inputs-v1",
+  "initial_archive": [
+    1,
+    3,
+    6
+  ],
+  "rounds": [
+    10,
+    20,
+    40
+  ],
+  "slots": [
+    1,
+    3
+  ],
+  "theta": [
+    "1/2",
+    "1/1",
+    "2/1",
+    "4/1"
+  ],
+  "caps": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "alpha": [
+    "1/20",
+    "1/10",
+    "1/5"
+  ],
+  "rules": [
+    "paper",
+    "implementation",
+    "round-index"
+  ],
+  "source_commit": "a32a4f8e0d2130dddb9c7fe7fb068e3d8d50e6fc",
+  "source_function": "EvolutionEngine.choose_subagent_tools",
+  "source_probe_initial": [
+    0,
+    1,
+    3,
+    6
+  ],
+  "source_probe_uniforms": [
+    "0/1",
+    "1/4",
+    "1/2",
+    "3/4",
+    "99/100"
+  ]
+}
